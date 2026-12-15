@@ -5,6 +5,6 @@ export default defineConfig({
   plugins: [react()],
   preview: {
     host: '0.0.0.0',
-    allowedHosts: ['yn-pos-2.onrender.com', 'yn-pos.onrender.com'],
+    allowedHosts: ['yn-pos.onrender.com'],
   },
 })
