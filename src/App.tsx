@@ -84,7 +84,7 @@ function PreferencesProvider({children}:{children:ReactNode}){
 }
 
 // Plain numbers: no currency symbol, and decimals only when needed (2 -> 2, 0.75 -> 0.75).
-const money=(n:number,_c?:string)=>new Intl.NumberFormat('en-US',{minimumFractionDigits:0,maximumFractionDigits:2}).format(n||0);
+const money=(n:number,_c?:string)=>{const v=n||0;return (v<0?'-':'')+'៛'+new Intl.NumberFormat('en-US',{minimumFractionDigits:0,maximumFractionDigits:2}).format(Math.abs(v))};
  const initialSettings:Settings={storeName:'YN POS',currency:'USD',taxEnabled:false,taxPercent:10,sound:true,vibration:true,scannerQuality:'fast',theme:'dark',allowNegativeStock:false,qrCodeUrl:undefined};
 function Layout(){
  const {t,lang,setLang,theme,setTheme}=usePrefs();
