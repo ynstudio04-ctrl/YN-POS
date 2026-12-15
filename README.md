@@ -67,4 +67,8 @@ When both variables are present, the app uses Supabase automatically and the sta
 ## YN POS V2
 This version adds the management-oriented UX shown in the YN POS concept: Dashboard, POS, Scanner, Products, Categories, Inventory, Customers, Suppliers, Employees, Cash Drawer, Reports, Receipts, and Settings. The mobile navigation prioritizes Home, Sale, Scan, Receipts, and More.
 
+<<<<<<< HEAD
 Product images can be taken with the phone camera or selected from the device. Images are resized and compressed in the browser (no background removal — the photo is kept as taken); the image is uploaded only after the product has a database ID.
+=======
+Product images can be taken with the phone camera or selected from the device. Images are resized and background-removal is attempted in-browser; the processed image is uploaded only after the product has a database ID.
+>>>>>>> 3f50a08f608e1c4cee56c9607c6c97ced5bf8e42

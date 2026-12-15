@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#15171c"/><path d="M145 112h55l112 157V112h55v288h-55L200 243v157h-55z" fill="#fff"/><circle cx="378" cy="378" r="30" fill="#2d5bff"/></svg>
+=======
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="120" fill="#08070c"/><path d="M145 112h55l112 157V112h55v288h-55L200 243v157h-55z" fill="#a855f7"/><circle cx="378" cy="378" r="30" fill="#fff"/></svg>
+>>>>>>> 3f50a08f608e1c4cee56c9607c6c97ced5bf8e42
